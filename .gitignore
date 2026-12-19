@@ -1,0 +1,12 @@
+.env
+.venv/
+venv/
+__pycache__/
+*.pyc
+chroma_db/
+chroma_db_direct_fallback/
+runtime/
+*.sqlite
+*.sqlite3
+*.log
+.pytest_cache/

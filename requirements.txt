@@ -1,0 +1,25 @@
+# ---- Core (required) ---------------------------------------------------------
+# Install CPU-only PyTorch FIRST (smaller, free):
+#   pip install torch --index-url https://download.pytorch.org/whl/cpu
+langgraph>=1.0,<2          # agent workflow / orchestration
+langchain-core>=1,<2        # messages, tools, structured output
+langchain-groq>=1,<2        # free Groq LLM (default provider)
+chromadb>=1.0,<2              # persistent vector database
+sentence-transformers>=3,<6   # free local embeddings (all-MiniLM-L6-v2)
+pydantic>=2.7,<3              # schemas / structured output
+requests>=2.32,<3             # PubMed E-utilities
+python-dotenv>=1,<2           # .env loading
+streamlit>=1.35,<2            # web UI
+
+# ---- Optional ----------------------------------------------------------------
+# langchain-ollama>=0.2       # only if LLM_PROVIDER=ollama (local, free)
+# langchain-google-genai>=2   # only if LLM_PROVIDER=gemini (free tier)
+# pytest>=8                   # optional; tests also run with: python -m unittest discover -s tests -t .
+
+# Advanced local orchestration
+langchain>=1,<2
+langgraph-checkpoint-sqlite>=3,<4
+# deepagents>=0.2,<1  # optional legacy audit tests only; not needed for Semester Edition
+mcp>=1.12,<2
+langsmith>=0.4,<1
+pytest>=8,<10

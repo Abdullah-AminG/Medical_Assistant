@@ -1,0 +1,9 @@
+CONSOLIDATED SEMESTER RELEASE — ACTUAL BUILD VERIFICATION
+83 dependency-light offline tests executed: 83 PASS, 0 failures, 0 errors.
+65 Python files parsed using Python 3.12 grammar.
+Full integration modules excluded from the offline run because LangGraph/LangChain Core/LangSmith/MCP are not installed in this environment. An attempted dependency installation could not locate LangGraph packages. The full preflight intentionally requires the framework; do not silently skip its checks in the user's installed environment.
+Five new offline regression checks cover complete explicit cases (including a third-person fictional case), empty MCP retrieval supplement, canonical URLs, no redundant structured validation retry, and measured token accounting. New scripted graph tests cover direct full-case routing and complete independent specialist/critique/supervisor/review execution; those framework tests are included but have not been executed here.
+No real Groq/PubMed/Europe PMC/Streamlit/LangSmith execution or speed measurement in this build environment. No guarantee of all specialists completing under external API quota. Earlier user-observed 68/68 preflight and 9/10 LangSmith are historical results, not the scores of this release.
+
+TEAM PACKAGING CHECK
+83 dependency-light offline tests rerun successfully (0 failures, 0 errors). Application Python source and dependencies are unchanged from the consolidated release. README rewritten for fresh installation; manual test guide added; older patch notes moved to docs/release_history. Full fresh dependency installation and live verification remain untested here.

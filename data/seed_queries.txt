@@ -1,0 +1,25 @@
+chest pain AND differential diagnosis
+chest pain AND acute coronary syndrome
+chest pain AND arm numbness
+exertional chest tightness AND angina
+palpitations AND arrhythmia
+syncope AND cardiac causes
+shortness of breath AND heart failure
+hypertension AND headache
+dizziness AND orthostatic hypotension
+dizziness AND vertigo
+headache AND migraine
+headache AND subarachnoid hemorrhage
+sudden weakness AND stroke
+slurred speech AND transient ischemic attack
+facial droop AND stroke
+numbness AND peripheral neuropathy
+seizure AND first seizure evaluation
+fatigue AND anemia
+fatigue AND thyroid
+heavy menstrual bleeding AND iron deficiency anemia
+fever AND stiff neck AND meningitis
+sore throat AND viral infection
+nausea AND vomiting AND gastroenteritis
+abdominal pain AND differential diagnosis
+shortness of breath AND pulmonary embolism
